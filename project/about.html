@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - StayKart</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <style>
+      .about-header {
+        background-color: #f7f9f9;
+        text-align: center;
+        padding: 4rem 2rem;
+      }
+      .about-header h1 {
+        font-family: var(--font-heading);
+        font-size: 3rem;
+        color: var(--primary-color);
+      }
+      .about-header p {
+        font-size: 1.1rem;
+        max-width: 600px;
+        margin: 1rem auto 0;
+      }
+      .about-content-section {
+        padding: 4rem 2rem;
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.8;
+      }
+    </style>
+  </head>
+  <body>
+    <?php include_once 'includes/header.php'; ?>
+
+    <main>
+      <div class="about-header">
+        <div class="container">
+          <h1>Our Story</h1>
+          <p>
+            Learn more about how StayKart is making it easier to find your next
+            perfect stay.
+          </p>
+        </div>
+      </div>
+
+      <div class="container">
+        <section class="about-content-section">
+          <h2>Welcome to StayKart</h2>
+          <p>
+            StayKart was founded with a simple goal: to create a trustworthy and
+            easy-to-use platform that connects property owners with people
+            looking for a place to stay. We believe that finding a rental
+            property should be a pleasant and straightforward experience, not a
+            complicated one.
+          </p>
+          <p>
+            Our platform allows owners to showcase their properties to a wide
+            audience, and it gives renters a curated selection of quality places
+            to choose from. Whether you're looking for a weekend getaway or a
+            long-term home, our mission is to ensure your next stay is just a
+            few clicks away.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <?php include_once 'includes/footer.php'; ?>
+  </body>
+</html>
